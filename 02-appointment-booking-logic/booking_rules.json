@@ -1,0 +1,6 @@
+{
+  "timezone": "Europe/Rome",
+  "min_notice_hours": 24,
+  "buffer_minutes": 15,
+  "reminders": ["24h_before", "2h_before"]
+}
