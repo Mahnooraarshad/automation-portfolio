@@ -1,0 +1,4 @@
+lead_id,status,channel,days_since_contact
+L001,new,email,0
+L002,qualified,whatsapp,2
+L003,follow_up,email,5
